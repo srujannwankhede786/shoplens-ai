@@ -1,26 +1,5 @@
-# Java / Spring Boot
-**/target/
-*.class
-*.log
-
-# Next.js / Node.js
-**/node_modules/
-**/.next/
-**/out/
-**/coverage/
-
-# IDE
-.idea/
-.vscode/
-*.iml
-
-# Environment variables and secrets
-.env
-.env.*
+node_modules/
+.next/
+target/
+.env*
 !.env.example
-application-local.yml
-application-local.properties
-
-# Operating system
-.DS_Store
-Thumbs.db
